@@ -1,4 +1,4 @@
-const API_BASE = 'https://everyone-hiring-grant-roommate.trycloudflare.com';
+const API_BASE = "https://unlimited-institutional-apnic-behavioral.trycloudflare.com";
 
 document.addEventListener("DOMContentLoaded", () => {
     if (typeof lucide !== 'undefined') {
